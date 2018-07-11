@@ -1,5 +1,3 @@
-# Resistor
-
 ![several different resistors](https://wcrsyyc.github.io/diy-blinky-bot/pictures/level2-resistor-parts.png "example resistors")
 
 What resistors commonly look like.  At least for the [through hole](https://en.wikipedia.org/wiki/Through-hole_technology) type used for these kits.
