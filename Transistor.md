@@ -12,4 +12,5 @@ Note: The transistors used and described here are [Bipolar Junction Transistors]
 
 More Information
 * [Transistors](https://en.wikipedia.org/wiki/Transistor)
-* [2N2222 information](https://en.wikipedia.org/wiki/2N2222).  Note that with the [TO-92](https://en.wikipedia.org/wiki/TO-92) package typically used here, a very small difference in the part number means that the pins are different leads.  2N2222A and PN2222A versus P2N2222A.
+* [2N2222](https://en.wikipedia.org/wiki/2N2222) NPN BJT Transistor.  Note that with the [TO-92](https://en.wikipedia.org/wiki/TO-92) package typically used here, a very small difference in the part number means that the pins are different leads.  2N2222A and PN2222A versus P2N2222A.
+* [2N3904](https://en.wikipedia.org/wiki/2N3904) NPN BJT Transistor.
